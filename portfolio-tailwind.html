@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Portfolio</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="font-['Open_Sans']">
+    <!-- HEADER -->
+    <header
+      class="pt-[50px] max-md:pt-[20px] bg-[#fff8f3] bg-[url('images/developer.png'),url('images/header_bg.png')] bg-no-repeat [background-position:23px_38px,bottom_right]"
+    >
+      <!-- NAVIGATION -->
+      <nav
+        class="max-w-[1140px] w-[71%] mx-auto flex justify-between items-center flex-wrap max-md:w-[95%]"
+      >
+        <!-- Logo -->
+        <div>
+          <h2 class="text-[45px] font-black">
+            Ma<span class="text-[#fd6e0a]">r</span>y
+          </h2>
+        </div>
+
+        <!-- Menu -->
+        <ul
+          class="flex gap-[51px] items-center list-none flex-wrap max-md:gap-4 mt-4 md:mt-0"
+        >
+          <li>
+            <a href="#" class="text-[20px] text-[#474747]">Portfolio</a>
+          </li>
+          <li>
+            <a href="#" class="text-[20px] text-[#474747]">Blog</a>
+          </li>
+          <li>
+            <button
+              class="bg-[#fd6e0a] text-white px-[35px] py-[18px] rounded-[5px] font-bold text-[20px]"
+            >
+              Hire me
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- BANNER -->
+      <section
+        class="mt-[47px] flex justify-between items-center flex-wrap ml-[230px] mr-[38px] max-md:ml-[20px] max-md:mr-[20px] max-md:flex-col max-md:text-center"
+      >
+        <!-- Banner Content -->
+        <div class="max-w-[585px] w-full md:w-[585px]">
+          <h2 class="text-[45px] font-semibold text-[#474747] mb-[5px]">
+            Hi, I am
+          </h2>
+          <h1
+            class="text-[85px] font-bold text-[#181818] mb-[20px] max-md:text-[44px]"
+          >
+            Mary Hardy
+          </h1>
+          <p class="text-[18px] text-[#757575] leading-[30px] mb-[30px]">
+            Shot what able cold new see hold. Friendly as an betrayed formerly
+            he. Morning because as to society behaved moments.
+          </p>
+
+          <!-- Buttons -->
+          <div class="flex gap-[20px] flex-wrap max-md:justify-center">
+            <button
+              class="bg-[#fd6e0a] text-white px-[35px] py-[18px] rounded-[5px] font-bold text-[20px]"
+            >
+              <i class="fa-solid fa-download"></i> Download CV
+            </button>
+            <button
+              class="bg-[#fd6e0a] text-white px-[35px] py-[18px] rounded-[5px] font-bold text-[20px]"
+            >
+              <i class="fa-solid fa-phone"></i> Contact
+            </button>
+          </div>
+        </div>
+
+        <!-- Banner Image -->
+        <div
+          class="mt-6 md:mt-0 w-full md:w-auto flex justify-center md:justify-end"
+        >
+          <img
+            src="images/hardy.png"
+            class="max-w-full md:max-w-[585px]"
+            alt="Mary Hardy"
+          />
+        </div>
+      </section>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="pt-32 md:pt-32 max-md:pt-16">
+      <div
+        class="bg-[#fff8f3] max-w-[1140px] w-[90%] mx-auto px-6 py-16 text-center md:text-left rounded-[5px]"
+      >
+        <!-- HEADING -->
+        <div class="max-w-[827px] mx-auto md:mx-0">
+          <h2 class="text-[35px] mb-8 font-bold">About Me</h2>
+          <p class="text-[18px] text-[#757575] leading-[30px] mb-8">
+            I, m a designer & developer with a passion for web design. I enjoy
+            developing simple, clean and slick websites that provide real value
+            to the end user. Thousands of clients have procured exceptional
+            results while working with me.
+          </p>
+        </div>
+
+        <!-- INFO -->
+        <div class="flex flex-wrap justify-around gap-10">
+          <div>
+            <p class="text-[20px] text-[#757575] leading-[30px]">Name:</p>
+            <h4 class="text-[20px]">Mary Hardy</h4>
+          </div>
+          <div>
+            <p class="text-[20px] text-[#757575] leading-[30px]">Email:</p>
+            <h4 class="text-[20px]">info@gmail.com</h4>
+          </div>
+          <div>
+            <p class="text-[20px] text-[#757575] leading-[30px]">
+              Date of birth:
+            </p>
+            <h4 class="text-[20px]">11 November 1987</h4>
+          </div>
+          <div>
+            <p class="text-[20px] text-[#757575] leading-[30px]">From:</p>
+            <h4 class="text-[20px]">Los Angeles, USA</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="pt-32 max-md:pt-16">
+      <div class="max-w-[1140px] w-[90%] mx-auto">
+        <div class="max-w-[827px] mx-auto text-center">
+          <h2 class="text-[35px] mb-8 font-bold">What I do</h2>
+          <p class="text-[18px] text-[#757575] leading-[30px] mb-8">
+            I have more than 10 years experience building software for clients
+            all over the world. Below is a quick overview of my main technical
+            skill sets and technologies i use. Want to find out more about my
+            experience? Check out my online resume and project portfolio.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 justify-center md:justify-between">
+          <!-- CARD 1 -->
+          <div class="p-6 shadow-[0_6px_50px_0_#00000011] w-full sm:w-[267px]">
+            <img src="images/icons/js.png" class="w-[44px] mb-6" alt="" />
+            <h3 class="text-[20px] text-[#181818] mb-4">Vanilla JavaScript</h3>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available. Aenean commodo
+              ligula eget dolor.
+            </p>
+          </div>
+          <!-- CARD 2 -->
+          <div class="p-6 shadow-[0_6px_50px_0_#00000011] w-full sm:w-[267px]">
+            <img src="images/icons/react.png" class="w-[44px] mb-6" alt="" />
+            <h3 class="text-[20px] text-[#181818] mb-4">React</h3>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available. Aenean commodo
+              ligula eget dolor.
+            </p>
+          </div>
+          <!-- CARD 3 -->
+          <div class="p-6 shadow-[0_6px_50px_0_#00000011] w-full sm:w-[267px]">
+            <img src="images/icons/nodejs.png" class="w-[44px] mb-6" alt="" />
+            <h3 class="text-[20px] text-[#181818] mb-4">Node Js</h3>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available. Aenean commodo
+              ligula eget dolor.
+            </p>
+          </div>
+          <!-- CARD 4 -->
+          <div class="p-6 shadow-[0_6px_50px_0_#00000011] w-full sm:w-[267px]">
+            <img src="images/icons/mongo.png" class="w-[44px] mb-6" alt="" />
+            <h3 class="text-[20px] text-[#181818] mb-4">MongoDB</h3>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available. Aenean commodo
+              ligula eget dolor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section class="pt-32 max-md:pt-16">
+      <div class="max-w-[827px] mx-auto text-center mb-12">
+        <h2 class="text-[35px] mb-8 font-bold">A summary of My Resume</h2>
+      </div>
+
+      <div
+        class="max-w-[1140px] w-[90%] mx-auto flex flex-col md:flex-row gap-6"
+      >
+        <!-- EDUCATION -->
+        <div class="md:w-1/2">
+          <h2 class="text-[30px] text-[#474747] mb-6">My Education</h2>
+
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+          <hr class="my-6" />
+          <!-- Repeat 2 more cards -->
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+          <hr class="my-6" />
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="md:w-1/2">
+          <h2 class="text-[30px] text-[#474747] mb-6">My Experience</h2>
+
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+          <hr class="my-6" />
+          <!-- Repeat 2 more cards -->
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+          <hr class="my-6" />
+          <div class="mb-6">
+            <h3 class="text-[25px] font-bold text-[#474747] mb-2">
+              Master in Computer Engineering
+            </h3>
+            <p class="text-[20px] font-semibold text-[#757575] mb-2">
+              Harvard University / 2015 - 2017
+            </p>
+            <p class="text-[16px] text-[#757575] leading-[28px]">
+              List skill/technologies here. You can change the icon above to any
+              of the 1500+ FontAwesome free icons available.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUTTON -->
+      <div class="text-center mt-12">
+        <button
+          class="bg-[#fd6e0a] text-white px-[35px] py-[18px] rounded-[5px] text-[20px] font-bold"
+        >
+          <i class="fa-solid fa-download"></i> Download CV
+        </button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#fff8f3] pt-32 pb-32 mt-32">
+      <section
+        class="max-w-[1140px] w-[90%] mx-auto flex flex-col md:flex-row gap-12 md:gap-24"
+      >
+        <!-- LEFT: Social -->
+        <div class="md:w-1/2">
+          <h2 class="text-[35px] font-bold mb-5">Lets Connect</h2>
+          <p class="text-[16px] text-[#474747] leading-[28px] mb-6">
+            Please fill out the form on this section to contact with me or call
+            between 9:00 A.M and 8.00 P.M ET, Monday through Friday.
+          </p>
+          <div class="flex gap-6">
+            <a href="#"
+              ><img src="images/icons/facebook.png" class="w-[24px]" alt=""
+            /></a>
+            <a href="#"
+              ><img src="images/icons/twitter.png" class="w-[24px]" alt=""
+            /></a>
+            <a href="#"
+              ><img src="images/icons/insta.png" class="w-[24px]" alt=""
+            /></a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <form class="md:w-1/2 flex flex-col gap-6">
+          <h2 class="text-[35px] font-bold mb-4">Let’s Message me</h2>
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="w-full px-6 py-4 rounded-[5px] border-none text-[#757575] focus:outline-none"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="w-full px-6 py-4 rounded-[5px] border-none text-[#757575] focus:outline-none"
+          />
+          <textarea
+            rows="6"
+            placeholder="Message"
+            class="w-full px-6 py-4 rounded-[5px] border-none text-[#757575] focus:outline-none"
+          ></textarea>
+          <input
+            type="submit"
+            value="Submit"
+            class="bg-[#fd6e0a] text-white px-8 py-4 rounded-[5px] font-bold cursor-pointer self-start"
+          />
+        </form>
+      </section>
+    </footer>
+  </body>
+</html>
